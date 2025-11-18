@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\reyna\\Downloads\\project 1\\project\\ConsoleAppTest\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{16A648D5-87E9-44AA-8D87-59CEC0835B17}|ConsoleAppTest\\ConsoleAppTest.csproj|c:\\users\\reyna\\downloads\\project 1\\project\\consoleapptest\\consoleapptest\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16A648D5-87E9-44AA-8D87-59CEC0835B17}|ConsoleAppTest\\ConsoleAppTest.csproj|solutionrelative:consoleapptest\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16A648D5-87E9-44AA-8D87-59CEC0835B17}|ConsoleAppTest\\ConsoleAppTest.csproj|c:\\users\\reyna\\downloads\\project 1\\project\\consoleapptest\\consoleapptest\\model\\inputmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16A648D5-87E9-44AA-8D87-59CEC0835B17}|ConsoleAppTest\\ConsoleAppTest.csproj|solutionrelative:consoleapptest\\model\\inputmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 153,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "InputModel.cs",
+              "DocumentMoniker": "C:\\Users\\reyna\\Downloads\\project 1\\project\\ConsoleAppTest\\ConsoleAppTest\\Model\\InputModel.cs",
+              "RelativeDocumentMoniker": "ConsoleAppTest\\Model\\InputModel.cs",
+              "ToolTip": "C:\\Users\\reyna\\Downloads\\project 1\\project\\ConsoleAppTest\\ConsoleAppTest\\Model\\InputModel.cs",
+              "RelativeToolTip": "ConsoleAppTest\\Model\\InputModel.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAuwA4AAAAgAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T10:32:48.197Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\reyna\\Downloads\\project 1\\project\\ConsoleAppTest\\ConsoleAppTest\\Program.cs",
+              "RelativeDocumentMoniker": "ConsoleAppTest\\Program.cs",
+              "ToolTip": "C:\\Users\\reyna\\Downloads\\project 1\\project\\ConsoleAppTest\\ConsoleAppTest\\Program.cs",
+              "RelativeToolTip": "ConsoleAppTest\\Program.cs",
+              "ViewState": "AQIAABAAAAAAAAAAAAAQwCUAAAAKAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T10:26:55.849Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

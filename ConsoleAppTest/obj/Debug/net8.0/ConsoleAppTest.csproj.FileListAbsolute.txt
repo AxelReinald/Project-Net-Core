@@ -1,0 +1,28 @@
+D:\project\ConsoleAppTest\ConsoleAppTest\bin\Debug\net8.0\ConsoleAppTest.exe
+D:\project\ConsoleAppTest\ConsoleAppTest\bin\Debug\net8.0\ConsoleAppTest.deps.json
+D:\project\ConsoleAppTest\ConsoleAppTest\bin\Debug\net8.0\ConsoleAppTest.runtimeconfig.json
+D:\project\ConsoleAppTest\ConsoleAppTest\bin\Debug\net8.0\ConsoleAppTest.dll
+D:\project\ConsoleAppTest\ConsoleAppTest\bin\Debug\net8.0\ConsoleAppTest.pdb
+D:\project\ConsoleAppTest\ConsoleAppTest\obj\Debug\net8.0\ConsoleAppTest.GeneratedMSBuildEditorConfig.editorconfig
+D:\project\ConsoleAppTest\ConsoleAppTest\obj\Debug\net8.0\ConsoleAppTest.AssemblyInfoInputs.cache
+D:\project\ConsoleAppTest\ConsoleAppTest\obj\Debug\net8.0\ConsoleAppTest.AssemblyInfo.cs
+D:\project\ConsoleAppTest\ConsoleAppTest\obj\Debug\net8.0\ConsoleAppTest.csproj.CoreCompileInputs.cache
+D:\project\ConsoleAppTest\ConsoleAppTest\obj\Debug\net8.0\ConsoleAppTest.dll
+D:\project\ConsoleAppTest\ConsoleAppTest\obj\Debug\net8.0\refint\ConsoleAppTest.dll
+D:\project\ConsoleAppTest\ConsoleAppTest\obj\Debug\net8.0\ConsoleAppTest.pdb
+D:\project\ConsoleAppTest\ConsoleAppTest\obj\Debug\net8.0\ConsoleAppTest.genruntimeconfig.cache
+D:\project\ConsoleAppTest\ConsoleAppTest\obj\Debug\net8.0\ref\ConsoleAppTest.dll
+C:\Users\reyna\Downloads\project 1\project\ConsoleAppTest\ConsoleAppTest\bin\Debug\net8.0\ConsoleAppTest.exe
+C:\Users\reyna\Downloads\project 1\project\ConsoleAppTest\ConsoleAppTest\bin\Debug\net8.0\ConsoleAppTest.deps.json
+C:\Users\reyna\Downloads\project 1\project\ConsoleAppTest\ConsoleAppTest\bin\Debug\net8.0\ConsoleAppTest.runtimeconfig.json
+C:\Users\reyna\Downloads\project 1\project\ConsoleAppTest\ConsoleAppTest\bin\Debug\net8.0\ConsoleAppTest.dll
+C:\Users\reyna\Downloads\project 1\project\ConsoleAppTest\ConsoleAppTest\bin\Debug\net8.0\ConsoleAppTest.pdb
+C:\Users\reyna\Downloads\project 1\project\ConsoleAppTest\ConsoleAppTest\obj\Debug\net8.0\ConsoleAppTest.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\reyna\Downloads\project 1\project\ConsoleAppTest\ConsoleAppTest\obj\Debug\net8.0\ConsoleAppTest.AssemblyInfoInputs.cache
+C:\Users\reyna\Downloads\project 1\project\ConsoleAppTest\ConsoleAppTest\obj\Debug\net8.0\ConsoleAppTest.AssemblyInfo.cs
+C:\Users\reyna\Downloads\project 1\project\ConsoleAppTest\ConsoleAppTest\obj\Debug\net8.0\ConsoleAppTest.csproj.CoreCompileInputs.cache
+C:\Users\reyna\Downloads\project 1\project\ConsoleAppTest\ConsoleAppTest\obj\Debug\net8.0\ConsoleAppTest.dll
+C:\Users\reyna\Downloads\project 1\project\ConsoleAppTest\ConsoleAppTest\obj\Debug\net8.0\refint\ConsoleAppTest.dll
+C:\Users\reyna\Downloads\project 1\project\ConsoleAppTest\ConsoleAppTest\obj\Debug\net8.0\ConsoleAppTest.pdb
+C:\Users\reyna\Downloads\project 1\project\ConsoleAppTest\ConsoleAppTest\obj\Debug\net8.0\ConsoleAppTest.genruntimeconfig.cache
+C:\Users\reyna\Downloads\project 1\project\ConsoleAppTest\ConsoleAppTest\obj\Debug\net8.0\ref\ConsoleAppTest.dll
